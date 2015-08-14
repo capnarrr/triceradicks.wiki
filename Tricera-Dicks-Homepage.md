@@ -1,4 +1,4 @@
-![](http://thesnort.com/extras/triceradicksicon.jpg)Welcome to the triceradicks wiki!![](http://thesnort.com/extras/triceradicksicon.jpg)
+![](http://thesnort.com/extras/triceradicksicon.jpg)
 
 For all your tricera dick needs.
 
