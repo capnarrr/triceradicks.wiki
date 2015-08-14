@@ -21,3 +21,5 @@ Player Limit: 30
 Player mark on map: True 
 
 Tribute Downloads: False
+
+_One for whippin, one for dickin, the other one just for pee._
